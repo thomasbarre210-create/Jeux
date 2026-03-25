@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
